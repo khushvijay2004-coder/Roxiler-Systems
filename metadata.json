@@ -1,0 +1,5 @@
+{
+  "name": "StoreRating - FullStack Challenge",
+  "description": "A comprehensive store rating and management platform with role-based access for Admins, Users, and Store Owners, featuring real-time filtering, sorting, and strict form validations.",
+  "requestFramePermissions": []
+}
